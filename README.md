@@ -475,6 +475,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Art and literature services.
 
+- <img src="https://framesail.com/favicon.ico" height="14"/> [Framesail](https://framesail.com/developers) - A remote MCP server that turns a script into a finished long-form video end to end: script generation, locked character and environment references, storyboard, voiceover, animated segments, and MP4 export, with every shot rendered against the same references. ~65 tools over a streamable-HTTP endpoint with OAuth.
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
 
 <br />
